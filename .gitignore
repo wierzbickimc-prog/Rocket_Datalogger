@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# Xcode user-specific data and build output
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+
+# Arduino build output
+*.elf
+*.hex
+*.bin
+*.map
+*.o
+*.a
+
