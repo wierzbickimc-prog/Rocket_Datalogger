@@ -51,7 +51,6 @@ float sum = 0;
 #define BETA 0.005       // needs to be tuned according to your application
 
 unsigned long start_time;
-LoRa.setSpreadingFactor(7);;
 
 
 // TODO: Make calibration routine
@@ -84,6 +83,8 @@ void setup() {
     while (1)
       ;
   }
+  LoRa.setSpreadingFactor(7);
+
   // Setting 1eruo filter parameters
   Serial.println("1Euro start");
   f.begin(FREQUENCY, MINCUTOFF, BETA);  // Setup for the 1 Euro Filter method.
