@@ -1,0 +1,47 @@
+** Drc report for RocketLogger_Rev4_2.kicad_pcb **
+** Created on 2026-08-09T18:26:35 **
+** Report includes: Errors, Warnings **
+
+** Found 9 DRC violations **
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Custom'
+    Local override; warning
+    @(17.5000 mm, 52.0000 mm): Footprint U1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Custom'
+    Local override; warning
+    @(17.5000 mm, 14.0000 mm): Footprint U2
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Custom'
+    Local override; warning
+    @(17.5000 mm, 91.0000 mm): Footprint U3
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Custom'
+    Local override; warning
+    @(17.5000 mm, 89.0000 mm): Footprint U4
+[lib_footprint_mismatch]: Footprint 'JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical' does not match copy in library 'Connector_JST'
+    Local override; warning
+    @(17.5000 mm, 107.0000 mm): Footprint J1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Custom'
+    Local override; warning
+    @(30.5000 mm, 3.0000 mm): Footprint HA1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'Custom'
+    Local override; warning
+    @(28.5000 mm, 3.0000 mm): Footprint HA2
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(17.5000 mm, 28.0000 mm): Reference field of U1
+    @(17.5000 mm, 28.0000 mm): PCB text 'ANTENNA / NOSE' on f.silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(17.5000 mm, 99.8000 mm): Footprint text of U4 (GPS)
+    @(17.5000 mm, 100.7000 mm): PCB text 'CONNECT BATTERY = ON' on f.silkscreen
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **
