@@ -1,0 +1,24 @@
+Rocket Logger Rev 5 preflight
+=============================
+RFM95W footprint geometry: Adafruit EagleCAD-derived
+Segments: 57  Vias: 2  Pads: 59
+Modeled copper/edge violations: 0
+Modeled unconnected used pads: 0
+
+RFM95W absolute carrier pad positions (mm):
+  G1  : (7.086, 1.270)
+  G2  : (9.626, 1.270)
+  G3  : (12.166, 1.270)
+  G4  : (14.706, 1.270)
+  G5  : (17.246, 1.270)
+  VIN : (7.086, 26.670)
+  GND : (9.626, 26.670)
+  EN  : (12.166, 26.670)
+  G0  : (14.706, 26.670)
+  SCK : (17.246, 26.670)
+  MISO: (19.786, 26.670)
+  MOSI: (22.326, 26.670)
+  CS  : (24.866, 26.670)
+  RST : (27.406, 26.670)
+
+Native KiCad DRC is mandatory before Gerber release.
