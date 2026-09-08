@@ -1,0 +1,589 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		642C5F0A2F4BC3B8008ADCB6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 642C5EF42F4BC3B7008ADCB6 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 642C5EFB2F4BC3B7008ADCB6;
+			remoteInfo = Flight_Tracker_v2;
+		};
+		642C5F142F4BC3B8008ADCB6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 642C5EF42F4BC3B7008ADCB6 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 642C5EFB2F4BC3B7008ADCB6;
+			remoteInfo = Flight_Tracker_v2;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		642C5EFC2F4BC3B7008ADCB6 /* Flight_Tracker_v2.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Flight_Tracker_v2.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		642C5F092F4BC3B8008ADCB6 /* Flight_Tracker_v2Tests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Flight_Tracker_v2Tests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		642C5F132F4BC3B8008ADCB6 /* Flight_Tracker_v2UITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Flight_Tracker_v2UITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		642C5EFE2F4BC3B7008ADCB6 /* Flight_Tracker_v2 */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Flight_Tracker_v2;
+			sourceTree = "<group>";
+		};
+		642C5F0C2F4BC3B8008ADCB6 /* Flight_Tracker_v2Tests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Flight_Tracker_v2Tests;
+			sourceTree = "<group>";
+		};
+		642C5F162F4BC3B8008ADCB6 /* Flight_Tracker_v2UITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Flight_Tracker_v2UITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		642C5EF92F4BC3B7008ADCB6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		642C5F062F4BC3B8008ADCB6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		642C5F102F4BC3B8008ADCB6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		642C5EF32F4BC3B7008ADCB6 = {
+			isa = PBXGroup;
+			children = (
+				642C5EFE2F4BC3B7008ADCB6 /* Flight_Tracker_v2 */,
+				642C5F0C2F4BC3B8008ADCB6 /* Flight_Tracker_v2Tests */,
+				642C5F162F4BC3B8008ADCB6 /* Flight_Tracker_v2UITests */,
+				642C5EFD2F4BC3B7008ADCB6 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		642C5EFD2F4BC3B7008ADCB6 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				642C5EFC2F4BC3B7008ADCB6 /* Flight_Tracker_v2.app */,
+				642C5F092F4BC3B8008ADCB6 /* Flight_Tracker_v2Tests.xctest */,
+				642C5F132F4BC3B8008ADCB6 /* Flight_Tracker_v2UITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		642C5EFB2F4BC3B7008ADCB6 /* Flight_Tracker_v2 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 642C5F1D2F4BC3B8008ADCB6 /* Build configuration list for PBXNativeTarget "Flight_Tracker_v2" */;
+			buildPhases = (
+				642C5EF82F4BC3B7008ADCB6 /* Sources */,
+				642C5EF92F4BC3B7008ADCB6 /* Frameworks */,
+				642C5EFA2F4BC3B7008ADCB6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				642C5EFE2F4BC3B7008ADCB6 /* Flight_Tracker_v2 */,
+			);
+			name = Flight_Tracker_v2;
+			packageProductDependencies = (
+			);
+			productName = Flight_Tracker_v2;
+			productReference = 642C5EFC2F4BC3B7008ADCB6 /* Flight_Tracker_v2.app */;
+			productType = "com.apple.product-type.application";
+		};
+		642C5F082F4BC3B8008ADCB6 /* Flight_Tracker_v2Tests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 642C5F202F4BC3B8008ADCB6 /* Build configuration list for PBXNativeTarget "Flight_Tracker_v2Tests" */;
+			buildPhases = (
+				642C5F052F4BC3B8008ADCB6 /* Sources */,
+				642C5F062F4BC3B8008ADCB6 /* Frameworks */,
+				642C5F072F4BC3B8008ADCB6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				642C5F0B2F4BC3B8008ADCB6 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				642C5F0C2F4BC3B8008ADCB6 /* Flight_Tracker_v2Tests */,
+			);
+			name = Flight_Tracker_v2Tests;
+			packageProductDependencies = (
+			);
+			productName = Flight_Tracker_v2Tests;
+			productReference = 642C5F092F4BC3B8008ADCB6 /* Flight_Tracker_v2Tests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		642C5F122F4BC3B8008ADCB6 /* Flight_Tracker_v2UITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 642C5F232F4BC3B8008ADCB6 /* Build configuration list for PBXNativeTarget "Flight_Tracker_v2UITests" */;
+			buildPhases = (
+				642C5F0F2F4BC3B8008ADCB6 /* Sources */,
+				642C5F102F4BC3B8008ADCB6 /* Frameworks */,
+				642C5F112F4BC3B8008ADCB6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				642C5F152F4BC3B8008ADCB6 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				642C5F162F4BC3B8008ADCB6 /* Flight_Tracker_v2UITests */,
+			);
+			name = Flight_Tracker_v2UITests;
+			packageProductDependencies = (
+			);
+			productName = Flight_Tracker_v2UITests;
+			productReference = 642C5F132F4BC3B8008ADCB6 /* Flight_Tracker_v2UITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		642C5EF42F4BC3B7008ADCB6 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					642C5EFB2F4BC3B7008ADCB6 = {
+						CreatedOnToolsVersion = 26.0.1;
+					};
+					642C5F082F4BC3B8008ADCB6 = {
+						CreatedOnToolsVersion = 26.0.1;
+						TestTargetID = 642C5EFB2F4BC3B7008ADCB6;
+					};
+					642C5F122F4BC3B8008ADCB6 = {
+						CreatedOnToolsVersion = 26.0.1;
+						TestTargetID = 642C5EFB2F4BC3B7008ADCB6;
+					};
+				};
+			};
+			buildConfigurationList = 642C5EF72F4BC3B7008ADCB6 /* Build configuration list for PBXProject "Flight_Tracker_v2" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 642C5EF32F4BC3B7008ADCB6;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 642C5EFD2F4BC3B7008ADCB6 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				642C5EFB2F4BC3B7008ADCB6 /* Flight_Tracker_v2 */,
+				642C5F082F4BC3B8008ADCB6 /* Flight_Tracker_v2Tests */,
+				642C5F122F4BC3B8008ADCB6 /* Flight_Tracker_v2UITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		642C5EFA2F4BC3B7008ADCB6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		642C5F072F4BC3B8008ADCB6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		642C5F112F4BC3B8008ADCB6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		642C5EF82F4BC3B7008ADCB6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		642C5F052F4BC3B8008ADCB6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		642C5F0F2F4BC3B8008ADCB6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		642C5F0B2F4BC3B8008ADCB6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 642C5EFB2F4BC3B7008ADCB6 /* Flight_Tracker_v2 */;
+			targetProxy = 642C5F0A2F4BC3B8008ADCB6 /* PBXContainerItemProxy */;
+		};
+		642C5F152F4BC3B8008ADCB6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 642C5EFB2F4BC3B7008ADCB6 /* Flight_Tracker_v2 */;
+			targetProxy = 642C5F142F4BC3B8008ADCB6 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		642C5F1B2F4BC3B8008ADCB6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = KT8HQRRS7G;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		642C5F1C2F4BC3B8008ADCB6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = KT8HQRRS7G;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		642C5F1E2F4BC3B8008ADCB6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = KT8HQRRS7G;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "Flight Tracker uses Bluetooth to connect to the FlightBase ground station.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Flight Tracker shows your location on the map to help you navigate to the logger.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "mike.Flight-Tracker-v2";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		642C5F1F2F4BC3B8008ADCB6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = KT8HQRRS7G;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "Flight Tracker uses Bluetooth to connect to the FlightBase ground station.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Flight Tracker shows your location on the map to help you navigate to the logger.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "mike.Flight-Tracker-v2";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		642C5F212F4BC3B8008ADCB6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = KT8HQRRS7G;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "mike.Flight-Tracker-v2Tests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Flight_Tracker_v2.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Flight_Tracker_v2";
+			};
+			name = Debug;
+		};
+		642C5F222F4BC3B8008ADCB6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = KT8HQRRS7G;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "mike.Flight-Tracker-v2Tests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Flight_Tracker_v2.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Flight_Tracker_v2";
+			};
+			name = Release;
+		};
+		642C5F242F4BC3B8008ADCB6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = KT8HQRRS7G;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "mike.Flight-Tracker-v2UITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Flight_Tracker_v2;
+			};
+			name = Debug;
+		};
+		642C5F252F4BC3B8008ADCB6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = KT8HQRRS7G;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "mike.Flight-Tracker-v2UITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Flight_Tracker_v2;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		642C5EF72F4BC3B7008ADCB6 /* Build configuration list for PBXProject "Flight_Tracker_v2" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				642C5F1B2F4BC3B8008ADCB6 /* Debug */,
+				642C5F1C2F4BC3B8008ADCB6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		642C5F1D2F4BC3B8008ADCB6 /* Build configuration list for PBXNativeTarget "Flight_Tracker_v2" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				642C5F1E2F4BC3B8008ADCB6 /* Debug */,
+				642C5F1F2F4BC3B8008ADCB6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		642C5F202F4BC3B8008ADCB6 /* Build configuration list for PBXNativeTarget "Flight_Tracker_v2Tests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				642C5F212F4BC3B8008ADCB6 /* Debug */,
+				642C5F222F4BC3B8008ADCB6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		642C5F232F4BC3B8008ADCB6 /* Build configuration list for PBXNativeTarget "Flight_Tracker_v2UITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				642C5F242F4BC3B8008ADCB6 /* Debug */,
+				642C5F252F4BC3B8008ADCB6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 642C5EF42F4BC3B7008ADCB6 /* Project object */;
+}
